@@ -8,11 +8,7 @@ They are the people who inhabit your settlements, giving your builds something t
 
 A citizen is not simply an NPC waiting for the player.
 
-They have a personality.  
-They have a place to live.  
-They have somewhere to work.  
-They have people to meet.  
-And they have a life to live.
+They have a personality. They have a place to live. They have somewhere to work. They have people to meet. And they have a life to live.
 
 ---
 
