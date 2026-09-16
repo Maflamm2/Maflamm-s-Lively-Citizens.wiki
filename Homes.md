@@ -1,5 +1,3 @@
-# 🏠 Homes
-
 > *"A house becomes a home when someone has a reason to return to it."*
 
 ## 🌱 More Than a Building
