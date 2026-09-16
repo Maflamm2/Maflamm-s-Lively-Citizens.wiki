@@ -1,5 +1,3 @@
-# 👨‍👩‍👧 Families
-
 > *"Some stories belong to a single person. Others are passed from one generation to the next."*
 
 ## 🌱 From Individuals to Families
