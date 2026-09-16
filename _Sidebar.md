@@ -1,10 +1,5 @@
-## 🏰 MLC Wiki
+## 👥 The People
 
-**Welcome**
-- [Home](Home)
-- [Getting Started](Getting-Started)
-
-**👥 Citizens**
 - [Citizens](Citizens)
 - [Personalities](Personalities)
 - [Jobs](Jobs)
@@ -12,24 +7,24 @@
 - [Relationships](Relationships)
 - [Families](Families)
 
-**🏘️ Settlements**
+## 🏘️ The Settlements
+
 - [Villages](Villages)
 - [Buildings](Buildings)
 - [Homes](Homes)
 
-**🗺️ Exploration**
+## 🗺️ The World
+
 - [Exploration](Exploration)
 - [Ancient Structures](Ancient-Structures)
 - [Relics](Relics)
 
-**⚒️ Items & Blocks**
-- [Items](Items)
-- [Blocks](Blocks)
+## 🪄 The Tools
+
 - [Master's Wand](Masters-Wand)
 
----
+## 📚 The Archives
 
-**📚 Wiki**
 - [About MLC](About-MLC)
 - [FAQ](FAQ)
 - [Changelog](Changelog)
