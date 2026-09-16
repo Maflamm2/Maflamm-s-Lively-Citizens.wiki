@@ -1,5 +1,3 @@
-# 📜
-
 > *"Every living world changes with time. So does MLC."*
 
 ## 🌱 About This Page
