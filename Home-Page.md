@@ -1,6 +1,7 @@
 _________________________________________________________________________________________________________________________________________________________
-
-<img width="590" height="546" alt="Maflamm&#39;s Lively Citizens logo 2" src="https://github.com/user-attachments/assets/7e599c57-bc46-4388-9130-d92d25155b50" />
+<p align="center">
+<img width="1080" height="450" alt="Maflamm’s Lively Citizens banner" src="https://github.com/user-attachments/assets/c2094e06-9c6a-46dd-9afb-9e80645a79a7" />
+</p>
 
 # 🏰 Maflamm's Lively Citizens Wiki
 
@@ -163,3 +164,7 @@ Whatever you choose to build,
 Welcome to the world of **Maflamm's Lively Citizens**.
 
 *Now... go build something worth living in.*
+
+<p align="center">
+<img width="490" height="446" alt="Maflamm&#39;s Lively Citizens logo 2" src="https://github.com/user-attachments/assets/7e599c57-bc46-4388-9130-d92d25155b50" />
+</p>
