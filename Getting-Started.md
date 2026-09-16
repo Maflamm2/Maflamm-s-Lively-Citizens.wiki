@@ -1,5 +1,3 @@
-# 🌱 Getting Started
-
 > *"Every living world begins with a single step."*
 
 ## 👋 Welcome to MLC
