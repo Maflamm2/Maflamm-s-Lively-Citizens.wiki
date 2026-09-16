@@ -1,5 +1,3 @@
-# 🗝️ Relics
-
 > *"Some things are forgotten. Others refuse to disappear."*
 
 ## 🌱 Echoes of Another Time
