@@ -1,5 +1,3 @@
-# 📖 About MLC
-
 > *"A world becomes memorable when something happens inside it."*
 
 ## 🏰 What Is MLC?
