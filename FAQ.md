@@ -1,5 +1,3 @@
-# ❓ Frequently Asked Questions
-
 > *"Every new world begins with a few questions."*
 
 ## ❓ What is MLC?
