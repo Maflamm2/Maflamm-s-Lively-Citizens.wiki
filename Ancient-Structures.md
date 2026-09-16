@@ -1,5 +1,3 @@
-# 🏚️ Ancient Structures
-
 > *"Some ruins are empty. Others are simply waiting to be understood."*
 
 ## 🌍 Traces of the Past
