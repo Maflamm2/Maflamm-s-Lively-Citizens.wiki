@@ -1,5 +1,3 @@
-# ❤️ Relationships
-
 > *"A village is built from houses. A community is built from connections."*
 
 ## 🌱 People Do Not Live Alone
