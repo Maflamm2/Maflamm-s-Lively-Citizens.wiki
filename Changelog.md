@@ -1,4 +1,4 @@
-# 📜 Changelog
+# 📜
 
 > *"Every living world changes with time. So does MLC."*
 
