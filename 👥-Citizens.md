@@ -1,5 +1,3 @@
-# 👥 Citizens
-
 > *"A village without its people is only a collection of empty houses."*
 
 Citizens are the heart of **Maflamm's Lively Citizens**.
