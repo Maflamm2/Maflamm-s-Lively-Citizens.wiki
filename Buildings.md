@@ -1,5 +1,3 @@
-# 🏗️ Buildings
-
 > *"Every building has a purpose. Every purpose gives a place its meaning."*
 
 ## 🌱 More Than Decoration
