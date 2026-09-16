@@ -1,7 +1,7 @@
 ## 🏰 MLC Wiki
 
 **Welcome**
-- [Home](Home Page)
+- [Home](Home-Page)
 - [Getting Started](Getting-Started)
 
 **👥 Citizens**
