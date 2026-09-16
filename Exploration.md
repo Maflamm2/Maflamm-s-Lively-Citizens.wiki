@@ -1,5 +1,3 @@
-# 🗺️ Exploration
-
 > *"Not every story begins at home."*
 
 ## 🌍 Beyond the Village
